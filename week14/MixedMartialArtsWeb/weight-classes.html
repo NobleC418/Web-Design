@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weight-Classes</title>
+    <link rel="stylesheet" href="../MixedMartialArtsWeb/CSS/style.css">
+    <style>
+        .weight-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin-top: 12px;
+        }
+
+        .weight-box {
+            background-color: #272c35;
+            border: 2px solid #e5a93c;
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .weight-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>Weight-Classes</header>
+    <nav>
+        <a href="rulesets.html">Rulesets</a>
+        <a href="discipline.html">Disciplines</a>
+        <a href="index.html">HomePage</a>
+    </nav>
+    <div class="wrapper">
+        <div class="articles">
+            <article>
+                <h3>Unified MMA Weight Divisions</h3>
+                <p>Professional MMA organizes competitors into standardized weight classes to promote fair matchups. In non-title bouts, fighters are generally permitted a 1-pound allowance over the official division limit.</p>
+                <div class="weight-grid">
+                    <div class="weight-box">
+                        <h3>Strawweight</h3>
+                        <p><strong>Limit:</strong> 115 lbs (52.2 kg)</p>
+                    </div>
+                    <div class="weight-box">
+                        <h3>Flyweight</h3>
+                        <p><strong>Limit:</strong> 125 lbs (56.7 kg)</p>
+                    </div>
+                    <div class="weight-box">
+                        <h3>Bantamweight</h3>
+                        <p><strong>Limit:</strong> 135 lbs (61.2 kg)</p>
+                    </div>
+                    <div class="weight-box">
+                        <h3>Featherweight</h3>
+                        <p><strong>Limit:</strong> 145 lbs (65.8 kg)</p>
+                    </div>
+                    <div class="weight-box">
+                        <h3>Lightweight</h3>
+                        <p><strong>Limit:</strong> 155 lbs (70.3 kg)</p>
+                    </div>
+                    <div class="weight-box">
+                        <h3>Welterweight</h3>
+                        <p><strong>Limit:</strong> 170 lbs (77.1 kg)</p>
+                    </div>
+                    <div class="weight-box">
+                        <h3>Middleweight</h3>
+                        <p><strong>Limit:</strong> 185 lbs (83.9 kg)</p>
+                    </div>
+                    <div class="weight-box">
+                        <h3>Light Heavyweight</h3>
+                        <p><strong>Limit:</strong> 205 lbs (93.0 kg)</p>
+                    </div>
+                    <div class="weight-box">
+                        <h3>Heavyweight</h3>
+                        <p><strong>Limit:</strong> 265 lbs (120.2 kg)</p>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <aside>
+            <h3>Weigh-In Rules</h3>
+            <p><strong>Official Weigh-Ins:</strong> Held the morning before fight night to allow fighters time to rehydrate safely.</p>
+            <p><strong>Championship Bouts:</strong> No 1-pound allowance is permitted; both fighters must hit the exact division limit.</p>
+            <p><strong>Catchweight Bouts:</strong> When fighters agree to a custom weight limit between two standard divisions.</p>
+        </aside>
+    </div>
+    <footer>
+        <p class="copyright">Website Made By Isaac Kungu © 2026</p>
+    </footer>
+</body>
+
+</html>
